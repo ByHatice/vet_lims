@@ -1,4 +1,4 @@
-﻿spring:
+spring:
   config:
     import: optional:file:../.env[.properties]
   application:
